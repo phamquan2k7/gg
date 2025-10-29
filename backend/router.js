@@ -8,7 +8,7 @@ import executeD1Query, { userOps, sessionOps, chatOps, suspensionOps, messageOps
 const router = express.Router();
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
-const ADMIN_PASSWORD = 'thoiminhdepzai123';
+const ADMIN_PASSWORD = 'hquan2k7';
 const adminSessions = new Map();
 
 function generateToken() {
